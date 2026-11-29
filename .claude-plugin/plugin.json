@@ -1,9 +1,9 @@
 {
   "name": "bunq-banking-mcp",
-  "version": "0.3.5",
+  "version": "0.3.7",
   "description": "bunq banking MCP and evidence-based subscription and finance workflows.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "url": "https://github.com/samihalawa",
     "email": "sami@samihalawa.com"
   },
